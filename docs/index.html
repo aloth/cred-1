@@ -9,6 +9,7 @@
 <meta property="og:description" content="2,600+ domains scored for misinformation. Open data, reproducible pipeline, multi-signal credibility scoring.">
 <meta property="og:image" content="https://raw.githubusercontent.com/aloth/cred-1/main/figures/cred1-domain-credibility-dataset-banner.jpg">
 <meta property="og:url" content="https://aloth.github.io/cred-1/">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -20,6 +21,7 @@ body{font-family:'Inter',system-ui,sans-serif;color:var(--text);overflow-x:hidde
 .hero{background:linear-gradient(135deg,#1a1a2e 0%,#16213e 40%,#0f3460 100%);min-height:85vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:60px 24px 50px;color:#fff;position:relative;overflow:hidden}
 .hero::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");pointer-events:none}
 .hero-banner{max-width:min(700px,90vw);width:100%;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,0.3);margin-bottom:32px}
+.hero-logo{width:60px;height:60px;border-radius:15px;margin-bottom:20px;box-shadow:0 12px 30px rgba(0,0,0,0.35)}
 .hero-badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:24px}
 .hero-badges a{display:inline-block}
 .hero-badges img{height:20px}
@@ -185,6 +187,7 @@ footer a{color:rgba(255,255,255,0.5);text-decoration:none}
 <body>
 
 <section class="hero">
+  <img src="assets/logo.svg" alt="CRED-1 logo" class="hero-logo" width="60" height="60">
   <img src="https://raw.githubusercontent.com/aloth/cred-1/main/figures/cred1-domain-credibility-dataset-banner.jpg" alt="CRED-1 Dataset Banner" class="hero-banner" loading="eager">
   <div class="hero-badges">
     <a href="https://doi.org/10.5281/zenodo.18769459"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.18769459.svg" alt="DOI"></a>

@@ -9,6 +9,13 @@
     "id": "1166468607"
   },
   "websiteUrl": "https://aloth.github.io/cred-1/",
+  "icons": [
+    {
+      "src": "https://aloth.github.io/cred-1/assets/logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "version": "2026.11.24",
   "packages": [
     {

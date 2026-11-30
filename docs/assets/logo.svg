@@ -1,0 +1,12 @@
+<!-- Copyright (c) 2026 Alexander Loth. All Rights Reserved. See LICENSE.md -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="cred1-bg" x1="8" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9f1239"/>
+      <stop offset="100%" stop-color="#4c0519"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#cred1-bg)"/>
+  <polygon points="32,12 49,22 49,42 32,52 15,42 15,22" fill="#ffffff" fill-opacity="0.11" stroke="#fda4af" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M23 32.5L29.2 38.5L41.5 25.5" stroke="#ffffff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

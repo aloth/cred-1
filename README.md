@@ -1,4 +1,4 @@
-# CRED-1: Open Domain Credibility Dataset
+# <img src="docs/assets/logo.svg" alt="" width="34" align="absmiddle"> CRED-1: Open Domain Credibility Dataset
 
 <p align="center">
   <img src="figures/cred1-domain-credibility-dataset-banner.jpg" alt="CRED-1 Domain Credibility Dataset Banner" width="100%">
@@ -387,6 +387,7 @@ CRED-1 is archived alongside three companion datasets, which are versioned toget
 
 - **Dataset:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Copyright 2025-2026 Alexander Loth.
 - **Code & CLI:** [MIT](LICENSE-MIT)
+- **Project name and brand assets:** [All Rights Reserved](docs/assets/LICENSE.md)
 
 The dataset is everything in `data/` and the releases built from it, including the copies on Zenodo and Hugging Face; [LICENSE](LICENSE) holds the CC BY 4.0 text. The code is `src/`, `pipeline/` and `examples/`; [LICENSE-MIT](LICENSE-MIT) holds the MIT text. The npm package `@aloth/cred1` ships both, so its license field reads `MIT AND CC-BY-4.0`.
 
