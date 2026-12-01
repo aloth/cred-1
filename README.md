@@ -1,7 +1,7 @@
 # <img src="docs/assets/logo.svg" alt="" width="34" align="absmiddle"> CRED-1: Open Domain Credibility Dataset
 
 <p align="center">
-  <img src="figures/cred1-domain-credibility-dataset-banner.jpg" alt="CRED-1 Domain Credibility Dataset Banner" width="100%">
+  <img src="https://aloth.github.io/cred-1/assets/readme-preview.png" alt="CRED-1 CLI and JSON output" width="760">
 </p>
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18769459.svg)](https://doi.org/10.5281/zenodo.18769459)
