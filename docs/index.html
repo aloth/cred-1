@@ -3,42 +3,55 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CRED-1: Open Domain Credibility Dataset, 2,600+ Domains Scored for Misinformation</title>
-<meta name="description" content="CRED-1 is an open, reproducible domain credibility dataset with 2,600+ domains scored for misinformation. Multi-signal scoring, CC BY 4.0, reproducible Python pipeline, plus a JavaScript library, CLI and MCP server.">
+<title>CRED-1: Open Domain Credibility Dataset (2,600+ Domains)</title>
+<meta name="description" content="Open, reproducible domain credibility dataset (2,600+ domains) for automated pre-bunking of misinformation. CC BY 4.0 data, TypeScript CLI, and MCP server.">
+<link rel="canonical" href="https://aloth.github.io/cred-1/">
 <meta property="og:title" content="CRED-1: Open Domain Credibility Dataset">
 <meta property="og:description" content="2,600+ domains scored for misinformation. Open data, reproducible pipeline, multi-signal credibility scoring.">
 <meta property="og:image" content="https://raw.githubusercontent.com/aloth/cred-1/main/figures/cred1-domain-credibility-dataset-banner.jpg">
 <meta property="og:url" content="https://aloth.github.io/cred-1/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CRED-1: Open Domain Credibility Dataset">
+<meta name="twitter:description" content="2,600+ domains scored for misinformation. CC BY 4.0 data, TypeScript CLI, and MCP server.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/aloth/cred-1/main/figures/cred1-domain-credibility-dataset-banner.jpg">
 <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--bg:#fafbfc;--dark:#1a1a2e;--surface:#fff;--border:#e1e4e8;--green:#28a745;--blue:#0366d6;--red:#d73a49;--yellow:#e36209;--purple:#6f42c1;--text:#24292e;--muted:#586069;--light:#f6f8fa}
+:root{--bg:#fafbfc;--dark:#18111b;--surface:#fff;--border:#e1e4e8;--accent:#9f1239;--accent-soft:#fda4af;--green:#28a745;--blue:#0366d6;--red:#d73a49;--yellow:#e36209;--purple:#6f42c1;--text:#24292e;--muted:#586069;--light:#f6f8fa}
 body{font-family:'Inter',system-ui,sans-serif;color:var(--text);overflow-x:hidden;-webkit-font-smoothing:antialiased;background:var(--bg)}
 
 /* Hero */
-.hero{background:linear-gradient(135deg,#1a1a2e 0%,#16213e 40%,#0f3460 100%);min-height:85vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:60px 24px 50px;color:#fff;position:relative;overflow:hidden}
+.hero{background:linear-gradient(135deg,#18111b 0%,#2b1224 48%,#4c0519 100%);min-height:82vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:52px 24px 48px;color:#fff;position:relative;overflow:hidden}
 .hero::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");pointer-events:none}
-.hero-banner{max-width:min(700px,90vw);width:100%;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,0.3);margin-bottom:32px}
-.hero-logo{width:60px;height:60px;border-radius:15px;margin-bottom:20px;box-shadow:0 12px 30px rgba(0,0,0,0.35)}
-.hero-badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:24px}
+.hero-banner{max-width:min(680px,90vw);width:100%;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,0.35);margin-top:32px;border:1px solid rgba(255,255,255,0.12)}
+.hero-terminal{max-width:min(660px,100%);width:100%;margin-top:30px;background:#120c16;border:1px solid rgba(253,164,175,0.24);border-radius:14px;overflow:hidden;text-align:left;box-shadow:0 20px 56px rgba(0,0,0,0.42)}
+.hero-term-bar{background:#1d1222;padding:10px 14px;display:flex;align-items:center;gap:7px;border-bottom:1px solid rgba(253,164,175,0.14)}
+.hero-term-dot{width:10px;height:10px;border-radius:50%}
+.hero-term-bar span{flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11.5px;color:rgba(255,255,255,0.5)}
+.hero-term-body{padding:16px 18px;font-family:'JetBrains Mono',monospace;font-size:12.5px;line-height:1.72;color:#f4f4f5;overflow-x:auto}
+.hero-term-body .p{color:#fda4af}.hero-term-body .k{color:#93c5fd}.hero-term-body .s{color:#fde68a}.hero-term-body .bad{color:#fb7185;font-weight:700}.hero-term-body .m{color:rgba(255,255,255,0.55)}
+@media(max-width:600px){.hero-term-body{font-size:11.5px;padding:13px 14px}}
+.hero-logo{width:64px;height:64px;border-radius:16px;margin-bottom:18px;box-shadow:0 12px 32px rgba(76,5,25,0.45)}
+.hero-badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:20px}
 .hero-badges a{display:inline-block}
 .hero-badges img{height:20px}
-.hero h1{font-size:clamp(2rem,6vw,3.5rem);font-weight:800;line-height:1.1;margin-bottom:16px;letter-spacing:-0.02em}
-.hero h1 .num{background:linear-gradient(135deg,#28a745,#22863a);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{font-size:clamp(1rem,2.5vw,1.2rem);color:rgba(255,255,255,0.65);max-width:580px;line-height:1.6;margin-bottom:32px}
-.hero-cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:8px;font-weight:600;font-size:0.95rem;text-decoration:none;transition:transform 0.2s}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem);font-weight:800;line-height:1.1;margin-bottom:16px;letter-spacing:-0.02em}
+.hero h1 .num{background:linear-gradient(135deg,#fda4af,#fb7185);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{font-size:clamp(1rem,2.5vw,1.18rem);color:rgba(255,255,255,0.78);max-width:580px;line-height:1.6;margin-bottom:28px}
+.hero-cta{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;width:100%;max-width:720px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:8px;font-weight:600;font-size:0.94rem;text-decoration:none;transition:transform 0.2s}
 .btn:hover{transform:translateY(-2px)}
-.btn-green{background:#28a745;color:#fff;box-shadow:0 4px 16px rgba(40,167,69,0.3)}
-.btn-white{background:rgba(255,255,255,0.1);color:#fff;border:1px solid rgba(255,255,255,0.25);backdrop-filter:blur(4px)}
+.btn-green{background:#be123c;color:#fff;box-shadow:0 4px 18px rgba(190,18,60,0.38)}
+.btn-white{background:rgba(255,255,255,0.11);color:#fff;border:1px solid rgba(255,255,255,0.26);backdrop-filter:blur(4px)}
 .btn svg{width:18px;height:18px;fill:currentColor}
+@media(max-width:600px){.hero-cta{display:grid;grid-template-columns:1fr 1fr;gap:10px}.hero-cta .btn{padding:11px 8px;font-size:0.82rem;gap:5px;white-space:nowrap}}
 
 /* Stats bar */
 .stats-bar{background:var(--dark);padding:32px 24px;display:flex;justify-content:center;gap:48px;flex-wrap:wrap}
 .stat{text-align:center}
-.stat .num{font-size:1.8rem;font-weight:800;color:#28a745}
+.stat .num{font-size:1.8rem;font-weight:800;color:#fda4af}
 .stat .label{font-size:0.8rem;color:rgba(255,255,255,0.5);margin-top:4px;text-transform:uppercase;letter-spacing:0.05em}
 
 /* Domain Lookup */
@@ -163,7 +176,6 @@ footer a{color:rgba(255,255,255,0.5);text-decoration:none}
   .result-card{padding:18px 16px}
 }
 </style>
-<link rel="canonical" href="https://aloth.github.io/cred-1/">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -187,8 +199,7 @@ footer a{color:rgba(255,255,255,0.5);text-decoration:none}
 <body>
 
 <section class="hero">
-  <img src="assets/logo.svg" alt="CRED-1 logo" class="hero-logo" width="60" height="60">
-  <img src="https://raw.githubusercontent.com/aloth/cred-1/main/figures/cred1-domain-credibility-dataset-banner.jpg" alt="CRED-1 Dataset Banner" class="hero-banner" loading="eager">
+  <img src="assets/logo.svg" alt="CRED-1 logo" class="hero-logo" width="64" height="64">
   <div class="hero-badges">
     <a href="https://doi.org/10.5281/zenodo.18769459"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.18769459.svg" alt="DOI"></a>
     <a href="https://creativecommons.org/licenses/by/4.0/"><img src="https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg" alt="CC BY 4.0"></a>
@@ -210,6 +221,22 @@ footer a{color:rgba(255,255,255,0.5);text-decoration:none}
       <svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
       GitHub
     </a>
+  </div>
+  <div class="hero-terminal" aria-label="CRED-1 CLI output example">
+    <div class="hero-term-bar">
+      <div class="hero-term-dot" style="background:#f87171"></div>
+      <div class="hero-term-dot" style="background:#fbbf24"></div>
+      <div class="hero-term-dot" style="background:#34d399"></div>
+      <span>cred1 CLI &middot; MCP Server</span>
+    </div>
+    <div class="hero-term-body">
+      <div><span class="p">$</span> npx @aloth/cred1 check infowars.com --json</div>
+      <div class="m">{</div>
+      <div>&nbsp;&nbsp;<span class="k">"domain"</span>: <span class="s">"infowars.com"</span>, <span class="k">"category"</span>: <span class="bad">"conspiracy"</span>,</div>
+      <div>&nbsp;&nbsp;<span class="k">"credibility_score"</span>: <span class="bad">0.08</span>, <span class="k">"confidence"</span>: <span class="s">"high"</span>,</div>
+      <div>&nbsp;&nbsp;<span class="k">"signals"</span>: [<span class="s">"mbfc"</span>, <span class="s">"iffy"</span>, <span class="s">"domain_age"</span>, <span class="s">"tls"</span>, <span class="s">"wiki"</span>]</div>
+      <div class="m">}</div>
+    </div>
   </div>
 </section>
 

@@ -1,0 +1,21 @@
+{
+  "title": "CRED-1: An Open Multi-Signal Domain Credibility Dataset",
+  "description": "Domain-level credibility ratings for news and information domains, aggregated from public source-rating initiatives and scored on a 0 to 1 scale from editorial classification, fact-check claims, web popularity and domain age. Ships as a dataset, a JavaScript library, a CLI and an MCP server.",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Loth, Alexander",
+      "orcid": "0009-0003-9327-6865"
+    }
+  ],
+  "keywords": [
+    "domain credibility",
+    "misinformation",
+    "disinformation",
+    "source rating",
+    "pre-bunking",
+    "news reliability"
+  ]
+}
