@@ -1,5 +1,10 @@
 # CRED-1 Changelog
 
+## 2026-12-02
+- **Total domains:** 2672
+- **Ages as of:** 2026-12-02
+- **Score updates:** 6 domains rescored by more than 0.01; 129 changed at all
+
 ## 2026-11-24
 - **Total domains:** 2672
 - **Ages as of:** 2026-11-24
