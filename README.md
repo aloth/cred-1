@@ -374,8 +374,8 @@ CRED-1 is archived alongside three companion datasets, which are versioned toget
 
 | Deposit | Concept DOI | Current version |
 |:---|:---|:---|
-| RogueGPT Stimulus Corpus | [10.5281/zenodo.18703137](https://doi.org/10.5281/zenodo.18703137) | [22225536](https://doi.org/10.5281/zenodo.22225536) (v1.2.0) |
-| JudgeGPT Human Perception Data | [10.5281/zenodo.18703384](https://doi.org/10.5281/zenodo.18703384) | [22226580](https://doi.org/10.5281/zenodo.22226580) (v1.2.0) |
+| RogueGPT Stimulus Corpus | [10.5281/zenodo.18703137](https://doi.org/10.5281/zenodo.18703137) | [23053786](https://doi.org/10.5281/zenodo.23053786) (v1.2.1) |
+| JudgeGPT Human Perception Data | [10.5281/zenodo.18703384](https://doi.org/10.5281/zenodo.18703384) | [23054089](https://doi.org/10.5281/zenodo.23054089) (v1.2.1) |
 | Expert Survey | [10.5281/zenodo.18703600](https://doi.org/10.5281/zenodo.18703600) | [22226924](https://doi.org/10.5281/zenodo.22226924) (v2.1.0) |
 
 ## Related Publications
