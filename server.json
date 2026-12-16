@@ -16,13 +16,13 @@
       "sizes": ["any"]
     }
   ],
-  "version": "2026.12.9",
+  "version": "2026.12.16",
   "packages": [
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@aloth/cred1",
-      "version": "2026.12.9",
+      "version": "2026.12.16",
       "runtimeHint": "npx",
       "runtimeArguments": [
         { "type": "positional", "value": "-y" }
