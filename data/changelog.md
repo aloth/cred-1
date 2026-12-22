@@ -1,5 +1,9 @@
 # CRED-1 Changelog
 
+## 2026-12-22
+- **Total domains:** 2672
+- **Ages as of:** 2026-12-22
+
 ## 2026-12-16
 - **Total domains:** 2672
 - **Ages as of:** 2026-12-16
